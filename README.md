@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there, I'm Karan Gautam 👋
 
-<!--
-**karansankhwar09-tech/karansankhwar09-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder, Creator & Lead Developer of **[ALIKA AI](https://alika-ai.vercel.app/)** — an autonomous, local-first voice and vision AI companion built for **Windows Desktop (64-bit Windows 10 & 11)** and **Android**, powered by **Google Gemini** and the **ALIKA Cloud Backend**.
 
-Here are some ideas to get you started:
+#### 🚀 Flagship Project
+- **[ALIKA AI](https://alika-ai.vercel.app/):** Real-time multimodal voice and screen-vision assistant with local-first memory handling and Bring-Your-Own-Key (BYOK) architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack & Focus Areas
+- **AI & Multimodal:** Google Gemini Live / Bidi API, Voice & Vision Pipelines, Local-First Agent Workflows
+- **Languages & Frameworks:** Python, TypeScript, React, Windows Desktop & Android App Development
+- **Cloud & Deployment:** Vercel, Supabase, GitHub Actions
+
+#### 🌐 Connect & Official Links
+- **Website:** [alika-ai.vercel.app](https://alika-ai.vercel.app/)
+- **About the Founder:** [alika-ai.vercel.app/about.html](https://alika-ai.vercel.app/about.html)
+- **LinkedIn:** [linkedin.com/in/karan-gautam-alika](https://www.linkedin.com/in/karan-gautam-alika/)
+- **DEV Community:** [dev.to/karansankhwar09tech](https://dev.to/karansankhwar09tech)
